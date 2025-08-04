@@ -1,3 +1,13 @@
+/* Font Definitions */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Arbutus Slab', serif;
+}
+
+.lead, .subheader, h4, h5, h6 {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 700;
+}
+
 body { padding-top: 56px; }
 .left-aligned { margin-left: auto; }
 .bg-dark { background-color: #343a40 !important; }
