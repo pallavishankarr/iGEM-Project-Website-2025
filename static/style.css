@@ -10,7 +10,7 @@ h1, h2, h3, h4, h5, h6 {
 
 body { padding-top: 56px; }
 .left-aligned { margin-left: auto; }
-.bg-dark { background-color: #343a40 !important; }
+.bg-dark { background-color: black !important; }
 .bg-hero { background-color: #45b06cff; }
 
 /* CALLOUT */
@@ -61,8 +61,8 @@ footer a:hover { color: white; text-decoration: underline; }
 }
 
 .dropdown-item:hover {
-    background-color: #45b06cff !important;
-    color: white !important;
+    color: #45b06cff !important;
+    background-color: transparent !important;
 }
 
 .dropdown-item {
