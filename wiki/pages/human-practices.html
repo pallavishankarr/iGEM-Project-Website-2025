@@ -1,5 +1,5 @@
 {% extends "layout.html" %}
-  
+
 {% block title %}Human Practices{% endblock %}
 {% block lead %}We ask every team to think deeply and creatively about whether their project is responsible and good for the world. Consider how the world affects your work and how your work affects the world.{% endblock %}
 
@@ -9,7 +9,7 @@
 <div class="row mt-4">
   <div class="col-12">
     <div class="text-center mb-4">
-             <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
+      <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
            alt="Hero Image" 
            class="img-fluid rounded shadow" 
            style="max-width: 100%; height: auto; max-height: 400px;">
@@ -17,10 +17,10 @@
   </div>
 </div>
 
-
+<!-- Main Content with Table of Contents -->
 <div class="row mt-4">
+  <!-- Sticky Table of Contents -->
   <div class="col-lg-3">
-    <!-- Sticky Table of Contents -->
     <div class="position-sticky" style="top: 100px;">
       <div class="card border-0 shadow-sm">
         <div class="card-header bg-primary text-white">
@@ -34,24 +34,24 @@
             <a class="nav-link py-1 px-0 text-decoration-none" href="#stakeholder-communication">
               <small>Stakeholder Communication</small>
             </a>
-                         <a class="nav-link py-1 px-0 text-decoration-none" href="#collaborations">
-               <small>Collaborations</small>
-             </a>
-             <div class="ms-3">
-               <a class="nav-link py-1 px-0 text-decoration-none" href="#city-spouts">
-                 <small>• City Spouts</small>
-               </a>
-               <a class="nav-link py-1 px-0 text-decoration-none" href="#jordan-boys-girls">
-                 <small>• Jordan Boys and Girls</small>
-               </a>
-               <a class="nav-link py-1 px-0 text-decoration-none" href="#student-organization">
-                 <small>• Student Organization</small>
-               </a>
-             </div>
-            <a class="nav-link py-1 px-0 text-decoration-none" href="#surveying-our-community">
-              <small>Surveying our Communicty</small>
+            <a class="nav-link py-1 px-0 text-decoration-none" href="#collaborations">
+              <small>Collaborations</small>
             </a>
+            <div class="ms-3">
+              <a class="nav-link py-1 px-0 text-decoration-none" href="#city-spouts">
+                <small>• City Spouts</small>
+              </a>
+              <a class="nav-link py-1 px-0 text-decoration-none" href="#jordan-boys-girls">
+                <small>• Jordan Boys and Girls</small>
+              </a>
+              <a class="nav-link py-1 px-0 text-decoration-none" href="#student-organization">
+                <small>• Student Organization</small>
+              </a>
+            </div>
             <a class="nav-link py-1 px-0 text-decoration-none" href="#surveying-our-community">
+              <small>Surveying our Community</small>
+            </a>
+            <a class="nav-link py-1 px-0 text-decoration-none" href="#ethical-considerations">
               <small>Ethical Considerations & Risk Analysis</small>
             </a>
           </nav>
@@ -60,48 +60,26 @@
     </div>
   </div>
 
-  <div class="row mt-4">
-    <div class="col-lg-9 offset-lg-3">
-      <div id="overview">
-        <h2>Overview</h2>
-        <hr />
-        <p>At iGEM, Human Practices is about more than just outreach. It's about actively considering the societal implications of your synthetic biology project and demonstrating how those considerations have shaped your work. This page documents our team's Human Practices activities and their impact on our project.</p>
-        <div class="bd-callout bd-callout-info">
-          <p>For more information, visit the <a href="https://responsibility.igem.org/human-practices/what-is-human-practices">Human Practices Hub</a>.</p>
-        </div>
-        <ul>
-          <li>You should demonstrate how you have thoughtfully and creatively addressed the question: "Is our project responsible and good for the world?"</li>
-          <li>Clearly identify the ethical, social, safety, security, and sustainability issues relevant to your project.</li>
-          <li>Document all interactions with experts, stakeholders, and the public.</li>
-          <li>Explain how the insights gained from your Human Practices activities influenced your project's purpose, design, and execution.</li>
-          <li>Discuss any ethical dilemmas or challenges encountered during your project.</li>
-          <li>Assess the potential social impact of your project, both positive and negative.</li>
-          <li>Consider the perspectives of diverse stakeholders.</li>
-        </ul>
-      </div>
-  
+  <!-- Main Content Area -->
   <div class="col-lg-9">
-    <div class="bd-callout bd-callout-info" id="silver-medal">
-      <h4>Silver Medal Criterion #2</h4>
-      <p>Explain how you have determined your work is responsible and good for the world.</p>
-      <hr />
-      <p>Visit the <a href="https://competition.igem.org/judging/medals">Medals page</a> for more information.</p>
-    </div>
-  
-    <div class="bd-callout bd-callout-info" id="integrated-hp">
-      <h4>Best Integrated Human Practices</h4>
-      <p>How does your project affect society and how does society influence the direction of your project? How might ethical considerations and stakeholder input guide your project purpose, design and the experiments you conduct in the lab? How did this feedback enter into the process of your work throughout the iGEM Competition? Document a thoughtful and creative approach to exploring these questions and how your project evolved in the process, to compete for this award.</p>
-      <hr />
-      <p>Visit the <a href="https://competition.igem.org/judging/special-prizes">Special Prizes page</a> for more information.</p>
-    </div>
-  </div>
-</div>
-
-<div class="row mt-4">
-  <div class="col-lg-9 offset-lg-3">
-    <div id="overview">
-      <h2>Overview</h2>
-      <hr />
+         <!-- Overview Section -->
+     <div id="overview">
+       <h2>Overview</h2>
+       
+       <!-- Overview Image -->
+       <div class="row mt-4">
+         <div class="col-12">
+           <div class="text-center mb-4">
+             <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
+                  alt="Overview Image" 
+                  class="img-fluid rounded shadow" 
+                  style="max-width: 100%; height: auto; max-height: 400px;">
+             <p class="text-muted mt-2"><small><em>Caption: Brief description of what this image shows</em></small></p>
+           </div>
+         </div>
+       </div>
+       
+       <hr />
       <p>At iGEM, Human Practices is about more than just outreach. It's about actively considering the societal implications of your synthetic biology project and demonstrating how those considerations have shaped your work. This page documents our team's Human Practices activities and their impact on our project.</p>
       <div class="bd-callout bd-callout-info">
         <p>For more information, visit the <a href="https://responsibility.igem.org/human-practices/what-is-human-practices">Human Practices Hub</a>.</p>
@@ -116,20 +94,83 @@
         <li>Consider the perspectives of diverse stakeholders.</li>
       </ul>
     </div>
-    
-    <div id="inspirations" class="mt-5">
-      <h2>Inspirations</h2>
+
+    <!-- Silver Medal Criterion -->
+    <div class="bd-callout bd-callout-info" id="silver-medal" class="mt-5">
+      <h4>Silver Medal Criterion #2</h4>
+      <p>Explain how you have determined your work is responsible and good for the world.</p>
       <hr />
-      <ul>
-        <li><a href="https://2024.igem.wiki/ju-krakow/human-practices">2024 JU-Krakow</a></li>
-        <li><a href="https://2024.igem.wiki/epfl/human-practices">2024 EPFL</a></li>
-        <li><a href="https://2024.igem.wiki/freiburg/human-practices">2024 Freiburg</a></li>
-        <li><a href="https://2024.igem.wiki/marburg/human-practices">2024 Marburg</a></li>
-        <li><a href="https://2024.igem.wiki/cjuh-jlu-china/human-practices">2024 CJUH-JLU-China</a></li>
-        <li><a href="https://2024.igem.wiki/stanford/human-practices">2024 Stanford</a></li>
-      </ul>
+      <p>Visit the <a href="https://competition.igem.org/judging/medals">Medals page</a> for more information.</p>
     </div>
-  </div>
-</div>
+
+    <!-- Best Integrated Human Practices -->
+    <div class="bd-callout bd-callout-info" id="integrated-hp">
+      <h4>Best Integrated Human Practices</h4>
+      <p>How does your project affect society and how does society influence the direction of your project? How might ethical considerations and stakeholder input guide your project purpose, design and the experiments you conduct in the lab? How did this feedback enter into the process of your work throughout the iGEM Competition? Document a thoughtful and creative approach to exploring these questions and how your project evolved in the process, to compete for this award.</p>
+      <hr />
+      <p>Visit the <a href="https://competition.igem.org/judging/special-prizes">Special Prizes page</a> for more information.</p>
+    </div>
+
+         <!-- Stakeholder Communication Section -->
+     <div id="stakeholder-communication" class="mt-5">
+       <h2>Stakeholder Communication</h2>
+       <hr />
+       <p>Add your stakeholder communication content here...</p>
+     </div>
+
+     <!-- Collaborations Section -->
+     <div id="collaborations" class="mt-5">
+       <h2>Collaborations</h2>
+       <hr />
+       <p>Add your collaborations overview content here...</p>
+       
+       <!-- City Spouts Subsection -->
+       <div id="city-spouts" class="mt-4">
+         <h3>City Spouts</h3>
+         <p>Add your City Spouts collaboration content here...</p>
+       </div>
+       
+       <!-- Jordan Boys and Girls Subsection -->
+       <div id="jordan-boys-girls" class="mt-4">
+         <h3>Jordan Boys and Girls</h3>
+         <p>Add your Jordan Boys and Girls collaboration content here...</p>
+       </div>
+       
+       <!-- Student Organization Subsection -->
+       <div id="student-organization" class="mt-4">
+         <h3>Student Organization</h3>
+         <p>Add your Student Organization collaboration content here...</p>
+       </div>
+     </div>
+
+     <!-- Surveying our Community Section -->
+     <div id="surveying-our-community" class="mt-5">
+       <h2>Surveying our Community</h2>
+       <hr />
+       <p>Add your community surveying content here...</p>
+     </div>
+
+     <!-- Ethical Considerations & Risk Analysis Section -->
+     <div id="ethical-considerations" class="mt-5">
+       <h2>Ethical Considerations & Risk Analysis</h2>
+       <hr />
+       <p>Add your ethical considerations and risk analysis content here...</p>
+     </div>
+
+     <!-- Inspirations Section -->
+     <div id="inspirations" class="mt-5">
+       <h2>Inspirations</h2>
+       <hr />
+       <ul>
+         <li><a href="https://2024.igem.wiki/ju-krakow/human-practices">2024 JU-Krakow</a></li>
+         <li><a href="https://2024.igem.wiki/epfl/human-practices">2024 EPFL</a></li>
+         <li><a href="https://2024.igem.wiki/freiburg/human-practices">2024 Freiburg</a></li>
+         <li><a href="https://2024.igem.wiki/marburg/human-practices">2024 Marburg</a></li>
+         <li><a href="https://2024.igem.wiki/cjuh-jlu-china/human-practices">2024 CJUH-JLU-China</a></li>
+         <li><a href="https://2024.igem.wiki/stanford/human-practices">2024 Stanford</a></li>
+       </ul>
+     </div>
+   </div>
+ </div>
 
 {% endblock %}
