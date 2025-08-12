@@ -71,3 +71,19 @@ footer a:hover { color: white; text-decoration: underline; }
     border-radius: 4px;
     margin: 2px 8px;
 }
+
+/* Table of Contents Styling in Human Practices (can be generalized to other pages as well) */
+.nav-link {
+    color: #6c757d;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #45b06cff !important;
+    transform: translateX(5px);
+}
+
+/* Smooth scrolling for anchor links */
+html {
+    scroll-behavior: smooth;
+}
