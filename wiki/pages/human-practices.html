@@ -1,7 +1,8 @@
 {% extends "layout.html" %}
 
 {% block title %}Human Practices{% endblock %}
-{% block lead %}We ask every team to think deeply and creatively about whether their project is responsible and good for the world. Consider how the world affects your work and how your work affects the world.{% endblock %}
+{% block lead %}We ask every team to think deeply and creatively about whether their project is responsible and good for
+the world. Consider how the world affects your work and how your work affects the world.{% endblock %}
 
 {% block page_content %}
 
@@ -9,10 +10,8 @@
 <div class="row mt-4">
   <div class="col-12">
     <div class="text-center mb-4">
-      <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-           alt="Hero Image" 
-           class="img-fluid rounded shadow" 
-           style="max-width: 100%; height: auto; max-height: 400px;">
+      <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" alt="Hero Image"
+        class="img-fluid rounded shadow" style="max-width: 100%; height: auto; max-height: 400px;">
     </div>
   </div>
 </div>
@@ -65,30 +64,32 @@
     <!-- Overview Section -->
     <div id="overview">
       <h2>Overview</h2>
-      
+
       <!-- Filler Photo for Graphic Showing Project Plan -->
       <div class="row mt-4">
         <div class="col-12">
           <div class="text-center mb-4">
-            <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                 alt="Overview Image" 
-                 class="img-fluid rounded shadow" 
-                 style="max-width: 100%; height: auto; max-height: 400px;">
-            <p class="text-muted mt-2"><small><em>Caption: Brief description of what this image shows, you can remove this caption as well if it is not needed</em></small></p>
+            <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" alt="Overview Image"
+              class="img-fluid rounded shadow" style="max-width: 100%; height: auto; max-height: 400px;">
+            <p class="text-muted mt-2"><small><em>Caption: Brief description of what this image shows, you can remove
+                  this caption as well if it is not needed</em></small></p>
           </div>
         </div>
       </div>
       <hr />
-      <p>At iGEM, Human Practices is about more than just outreach. It's about actively considering the societal implications of your synthetic biology project and demonstrating how those considerations have shaped your work. This page documents our team's Human Practices activities and their impact on our project.</p>
+      <p>At iGEM, Human Practices is about more than just outreach. It's about actively considering the societal
+        implications of your synthetic biology project and demonstrating how those considerations have shaped your work.
+        This page documents our team's Human Practices activities and their impact on our project.</p>
       <div class="bd-callout bd-callout-info">
-        <p>For more information, visit the <a href="https://responsibility.igem.org/human-practices/what-is-human-practices">Human Practices Hub</a>.</p>
+        <p>For more information, visit the <a
+            href="https://responsibility.igem.org/human-practices/what-is-human-practices">Human Practices Hub</a>.</p>
       </div>
 
       <!-- Stakeholder Communication Section -->
       <div id="stakeholder-communication" class="mt-5">
         <h2>Stakeholder Communication</h2>
         <hr />
-        
+
         <div class="row">
           <!-- Left Side - Circular Photos -->
           <div class="col-lg-4">
@@ -96,172 +97,166 @@
               <!-- Stakeholder 1 -->
               <div class="stakeholder-photo-container mb-4" data-stakeholder="1">
                 <div class="stakeholder-photo active" onclick="showStakeholder(1)">
-                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                       alt="Stakeholder 1" 
-                       class="rounded-circle img-fluid">
+                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" alt="Stakeholder 1"
+                    class="rounded-circle img-fluid">
                   <div class="stakeholder-name">Stakeholder 1</div>
                 </div>
               </div>
-              
+
               <!-- Stakeholder 2 -->
               <div class="stakeholder-photo-container mb-4" data-stakeholder="2">
                 <div class="stakeholder-photo" onclick="showStakeholder(2)">
-                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                       alt="Stakeholder 2" 
-                       class="rounded-circle img-fluid">
+                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" alt="Stakeholder 2"
+                    class="rounded-circle img-fluid">
                   <div class="stakeholder-name">Stakeholder 2</div>
                 </div>
               </div>
-              
+
               <!-- Stakeholder 3 -->
               <div class="stakeholder-photo-container mb-4" data-stakeholder="3">
                 <div class="stakeholder-photo" onclick="showStakeholder(3)">
-                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                       alt="Stakeholder 3" 
-                       class="rounded-circle img-fluid">
+                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" alt="Stakeholder 3"
+                    class="rounded-circle img-fluid">
                   <div class="stakeholder-name">Stakeholder 3</div>
                 </div>
               </div>
             </div>
           </div>
-          
+
           <!-- Right Side - Collapsible Boxes -->
           <div class="col-lg-8">
             <div class="stakeholder-content">
               <!-- Stakeholder 1 Content -->
               <div id="stakeholder-1-content" class="stakeholder-panel active">
-                                 <div class="collapsible-box mb-3">
-                   <div class="box-header" onclick="toggleBox('role-1')">
-                     <h5 class="mb-0">Role</h5>
-                     <span class="toggle-icon">▼</span>
-                   </div>
-                   <div id="role-1" class="box-content">
-                     <p>Add stakeholder 1's role here...</p>
-                   </div>
-                 </div>
-                 
-                 <div class="collapsible-box mb-3">
-                   <div class="box-header" onclick="toggleBox('overview-1')">
-                     <h5 class="mb-0">Overview</h5>
-                     <span class="toggle-icon">▼</span>
-                   </div>
-                   <div id="overview-1" class="box-content">
-                     <p>Add stakeholder 1's overview here...</p>
-                   </div>
-                 </div>
-                 
-                 <div class="collapsible-box mb-3">
-                   <div class="box-header" onclick="toggleBox('discussion-1')">
-                     <h5 class="mb-0">Discussion</h5>
-                     <span class="toggle-icon">▼</span>
-                   </div>
-                   <div id="discussion-1" class="box-content">
-                     <p>Add stakeholder 1's discussion here...</p>
-                   </div>
-                 </div>
-                 
-                 <div class="collapsible-box mb-3">
-                   <div class="box-header" onclick="toggleBox('photos-1')">
-                     <h5 class="mb-0">Photos</h5>
-                     <span class="toggle-icon">▼</span>
-                   </div>
-                   <div id="photos-1" class="box-content">
-                     <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                          alt="Stakeholder 1 Photos" 
-                          class="img-fluid rounded">
-                   </div>
-                 </div>
+                <div class="collapsible-box mb-3">
+                  <div class="box-header" onclick="toggleBox('role-1')">
+                    <h5 class="mb-0">Role</h5>
+                    <span class="toggle-icon">▼</span>
+                  </div>
+                  <div id="role-1" class="box-content">
+                    <p>Add stakeholder 1's role here...</p>
+                  </div>
+                </div>
+
+                <div class="collapsible-box mb-3">
+                  <div class="box-header" onclick="toggleBox('overview-1')">
+                    <h5 class="mb-0">Overview</h5>
+                    <span class="toggle-icon">▼</span>
+                  </div>
+                  <div id="overview-1" class="box-content">
+                    <p>Add stakeholder 1's overview here...</p>
+                  </div>
+                </div>
+
+                <div class="collapsible-box mb-3">
+                  <div class="box-header" onclick="toggleBox('discussion-1')">
+                    <h5 class="mb-0">Discussion</h5>
+                    <span class="toggle-icon">▼</span>
+                  </div>
+                  <div id="discussion-1" class="box-content">
+                    <p>Add stakeholder 1's discussion here...</p>
+                  </div>
+                </div>
+
+                <div class="collapsible-box mb-3">
+                  <div class="box-header" onclick="toggleBox('photos-1')">
+                    <h5 class="mb-0">Photos</h5>
+                    <span class="toggle-icon">▼</span>
+                  </div>
+                  <div id="photos-1" class="box-content">
+                    <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
+                      alt="Stakeholder 1 Photos" class="img-fluid rounded">
+                  </div>
+                </div>
               </div>
-              
-                             <!-- Stakeholder 2 Content -->
-               <div id="stakeholder-2-content" class="stakeholder-panel">
-                 <div class="collapsible-box mb-3">
-                   <div class="box-header" onclick="toggleBox('role-2')">
-                     <h5 class="mb-0">Role</h5>
-                     <span class="toggle-icon">▼</span>
-                   </div>
-                   <div id="role-2" class="box-content">
-                     <p>Add stakeholder 2's role here...</p>
-                   </div>
-                 </div>
-                 
-                 <div class="collapsible-box mb-3">
-                   <div class="box-header" onclick="toggleBox('overview-2')">
-                     <h5 class="mb-0">Overview</h5>
-                     <span class="toggle-icon">▼</span>
-                   </div>
-                   <div id="overview-2" class="box-content">
-                     <p>Add stakeholder 2's overview here...</p>
-                   </div>
-                 </div>
-                 
-                 <div class="collapsible-box mb-3">
-                   <div class="box-header" onclick="toggleBox('discussion-2')">
-                     <h5 class="mb-0">Discussion</h5>
-                     <span class="toggle-icon">▼</span>
-                   </div>
-                   <div id="discussion-2" class="box-content">
-                     <p>Add stakeholder 2's discussion here...</p>
-                   </div>
-                 </div>
-                 
-                 <div class="collapsible-box mb-3">
-                   <div class="box-header" onclick="toggleBox('photos-2')">
-                     <h5 class="mb-0">Photos</h5>
-                     <span class="toggle-icon">▼</span>
-                   </div>
-                   <div id="photos-2" class="box-content">
-                     <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                          alt="Stakeholder 2 Photos" 
-                          class="img-fluid rounded">
-                   </div>
-                 </div>
-               </div>
-              
-                             <!-- Stakeholder 3 Content -->
-               <div id="stakeholder-3-content" class="stakeholder-panel">
-                 <div class="collapsible-box mb-3">
-                   <div class="box-header" onclick="toggleBox('role-3')">
-                     <h5 class="mb-0">Role</h5>
-                     <span class="toggle-icon">▼</span>
-                   </div>
-                   <div id="role-3" class="box-content">
-                     <p>Add stakeholder 3's role here...</p>
-                   </div>
-                 </div>
-                 
-                 <div class="collapsible-box mb-3">
-                   <div class="box-header" onclick="toggleBox('overview-3')">
-                     <h5 class="mb-0">Overview</h5>
-                     <span class="toggle-icon">▼</span>
-                   </div>
-                   <div id="overview-3" class="box-content">
-                     <p>Add stakeholder 3's overview here...</p>
-                   </div>
-                 </div>
-                 
-                 <div class="collapsible-box mb-3">
-                   <div class="box-header" onclick="toggleBox('discussion-3')">
-                     <h5 class="mb-0">Discussion</h5>
-                     <span class="toggle-icon">▼</span>
-                   </div>
-                   <div id="discussion-3" class="box-content">
-                     <p>Add stakeholder 3's discussion here...</p>
-                   </div>
-                 </div>
-                 
-                 <div class="collapsible-box mb-3">
-                   <div class="box-header" onclick="toggleBox('photos-3')">
-                     <h5 class="mb-0">Photos</h5>
-                     <span class="toggle-icon">▼</span>
-                   </div>
-                   <div id="photos-3" class="box-content">
-                     <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                          alt="Stakeholder 3 Photos" 
-                          class="img-fluid rounded">
-                   </div>
-                 </div>
-               </div>
+
+              <!-- Stakeholder 2 Content -->
+              <div id="stakeholder-2-content" class="stakeholder-panel">
+                <div class="collapsible-box mb-3">
+                  <div class="box-header" onclick="toggleBox('role-2')">
+                    <h5 class="mb-0">Role</h5>
+                    <span class="toggle-icon">▼</span>
+                  </div>
+                  <div id="role-2" class="box-content">
+                    <p>Add stakeholder 2's role here...</p>
+                  </div>
+                </div>
+
+                <div class="collapsible-box mb-3">
+                  <div class="box-header" onclick="toggleBox('overview-2')">
+                    <h5 class="mb-0">Overview</h5>
+                    <span class="toggle-icon">▼</span>
+                  </div>
+                  <div id="overview-2" class="box-content">
+                    <p>Add stakeholder 2's overview here...</p>
+                  </div>
+                </div>
+
+                <div class="collapsible-box mb-3">
+                  <div class="box-header" onclick="toggleBox('discussion-2')">
+                    <h5 class="mb-0">Discussion</h5>
+                    <span class="toggle-icon">▼</span>
+                  </div>
+                  <div id="discussion-2" class="box-content">
+                    <p>Add stakeholder 2's discussion here...</p>
+                  </div>
+                </div>
+
+                <div class="collapsible-box mb-3">
+                  <div class="box-header" onclick="toggleBox('photos-2')">
+                    <h5 class="mb-0">Photos</h5>
+                    <span class="toggle-icon">▼</span>
+                  </div>
+                  <div id="photos-2" class="box-content">
+                    <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
+                      alt="Stakeholder 2 Photos" class="img-fluid rounded">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Stakeholder 3 Content -->
+              <div id="stakeholder-3-content" class="stakeholder-panel">
+                <div class="collapsible-box mb-3">
+                  <div class="box-header" onclick="toggleBox('role-3')">
+                    <h5 class="mb-0">Role</h5>
+                    <span class="toggle-icon">▼</span>
+                  </div>
+                  <div id="role-3" class="box-content">
+                    <p>Add stakeholder 3's role here...</p>
+                  </div>
+                </div>
+
+                <div class="collapsible-box mb-3">
+                  <div class="box-header" onclick="toggleBox('overview-3')">
+                    <h5 class="mb-0">Overview</h5>
+                    <span class="toggle-icon">▼</span>
+                  </div>
+                  <div id="overview-3" class="box-content">
+                    <p>Add stakeholder 3's overview here...</p>
+                  </div>
+                </div>
+
+                <div class="collapsible-box mb-3">
+                  <div class="box-header" onclick="toggleBox('discussion-3')">
+                    <h5 class="mb-0">Discussion</h5>
+                    <span class="toggle-icon">▼</span>
+                  </div>
+                  <div id="discussion-3" class="box-content">
+                    <p>Add stakeholder 3's discussion here...</p>
+                  </div>
+                </div>
+
+                <div class="collapsible-box mb-3">
+                  <div class="box-header" onclick="toggleBox('photos-3')">
+                    <h5 class="mb-0">Photos</h5>
+                    <span class="toggle-icon">▼</span>
+                  </div>
+                  <div id="photos-3" class="box-content">
+                    <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
+                      alt="Stakeholder 3 Photos" class="img-fluid rounded">
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -272,90 +267,147 @@
         <h2>Collaborations</h2>
         <hr />
         <p>Add your collaborations overview content here...</p>
-        
+
         <!-- City Spouts Subsection -->
         <div id="city-spouts" class="mt-4">
           <h3>City Spouts</h3>
-          <p>Add your City Spouts collaboration content here...</p>
-        </div>
-        
-        <!-- Jordan Boys and Girls Subsection -->
-        <div id="jordan-boys-girls" class="mt-4">
-          <h3>Jordan Boys and Girls</h3>
-          <p>Add your Jordan Boys and Girls collaboration content here...</p>
-        </div>
-        
-        <!-- Student Organization Subsection -->
-        <div id="student-organization" class="mt-4">
-          <h3>Student Organization</h3>
-          <p>Add your Student Organization collaboration content here...</p>
+          <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" alt="City Spouts Group Photo"
+            class="img-fluid rounded shadow" style="max-width: 100%; height: auto; max-height: 400px;">
+
+          <!-- Overview Text Box -->
+          <div class="rounded-text-box mt-3">
+            <h4 class="text-box-header mb-3">Overview</h4>
+            <p class="mb-0">Add your City Spouts overview content here...</p>
+          </div>
+          <!-- Collaboration Ideation Text Box -->
+          <div class="rounded-text-box mt-3">
+            <h4 class="text-box-header mb-3">Collaboration Ideation</h4>
+            <p class="mb-0">Add your City Spouts collaboration ideation content here...</p>
+          </div>
+          <!-- What We Learned Text Box -->
+          <div class="rounded-text-box mt-3">
+            <h4 class="text-box-header mb-3">What we learned</h4>
+            <p class="mb-0">Add what you learned about City Spouts here...</p>
+          </div>
+
         </div>
       </div>
 
-      <!-- Surveying our Community Section -->
-      <div id="surveying-our-community" class="mt-5">
-        <h2>Surveying our Community</h2>
-        <hr />
-        <p>Add your community surveying content here...</p>
-      </div>
+             <!-- Jordan Boys and Girls Subsection -->
+       <div id="jordan-boys-girls" class="mt-4">
+         <h3>Jordan Boys and Girls</h3>
+         <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
+           alt="Jordan Boys and Girls Group Photo" class="img-fluid rounded shadow"
+           style="max-width: 100%; height: auto; max-height: 400px;">
 
-      <!-- Ethical Considerations & Risk Analysis Section -->
-      <div id="ethical-considerations" class="mt-5">
-        <h2>Ethical Considerations & Risk Analysis</h2>
-        <hr />
-        <p>Add your ethical considerations and risk analysis content here...</p>
-      </div>
+         <!-- Overview Text Box -->
+         <div class="rounded-text-box mt-3">
+           <h4 class="text-box-header mb-3">Overview</h4>
+           <p class="mb-0">Add your Jordan Boys and Girls overview content here...</p>
+         </div>
+         <!-- Collaboration Ideation Text Box -->
+         <div class="rounded-text-box mt-3">
+           <h4 class="text-box-header mb-3">Collaboration Ideation</h4>
+           <p class="mb-0">Add your Jordan Boys and Girls collaboration ideation content here...</p>
+         </div>
+         <!-- What We Learned Text Box -->
+         <div class="rounded-text-box mt-3">
+           <h4 class="text-box-header mb-3">What we learned</h4>
+           <p class="mb-0">Add what you learned about Jordan Boys and Girls here...</p>
+         </div>
 
-      <!-- Inspirations Section -->
-      <div id="inspirations" class="mt-5">
-        <h2>Inspirations</h2>
-        <hr />
-        <ul>
-          <li><a href="https://2024.igem.wiki/ju-krakow/human-practices">2024 JU-Krakow</a></li>
-          <li><a href="https://2024.igem.wiki/epfl/human-practices">2024 EPFL</a></li>
-          <li><a href="https://2024.igem.wiki/freiburg/human-practices">2024 Freiburg</a></li>
-          <li><a href="https://2024.igem.wiki/marburg/human-practices">2024 Marburg</a></li>
-          <li><a href="https://2024.igem.wiki/cjuh-jlu-china/human-practices">2024 CJUH-JLU-China</a></li>
-          <li><a href="https://2024.igem.wiki/stanford/human-practices">2024 Stanford</a></li>
-        </ul>
-      </div>
+       </div>
+
+             <!-- Student Organization Subsection -->
+       <div id="student-organization" class="mt-4">
+         <h3>Student Organization</h3>
+         <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
+           alt="Student Organization Group Photo" class="img-fluid rounded shadow"
+           style="max-width: 100%; height: auto; max-height: 400px;">
+
+         <!-- Overview Text Box -->
+         <div class="rounded-text-box mt-3">
+           <h4 class="text-box-header mb-3">Overview</h4>
+           <p class="mb-0">Add your Student Organization overview content here...</p>
+         </div>
+         <!-- Collaboration Ideation Text Box -->
+         <div class="rounded-text-box mt-3">
+           <h4 class="text-box-header mb-3">Collaboration Ideation</h4>
+           <p class="mb-0">Add your Student Organization collaboration ideation content here...</p>
+         </div>
+         <!-- What We Learned Text Box -->
+         <div class="rounded-text-box mt-3">
+           <h4 class="text-box-header mb-3">What we learned</h4>
+           <p class="mb-0">Add what you learned about Student Organization here...</p>
+         </div>
+
+       </div>
+    </div>
+
+    <!-- Surveying our Community Section -->
+    <div id="surveying-our-community" class="mt-5">
+      <h2>Surveying our Community</h2>
+      <hr />
+      <p>Add your community surveying content here...</p>
+    </div>
+
+    <!-- Ethical Considerations & Risk Analysis Section -->
+    <div id="ethical-considerations" class="mt-5">
+      <h2>Ethical Considerations & Risk Analysis</h2>
+      <hr />
+      <p>Add your ethical considerations and risk analysis content here...</p>
+    </div>
+
+    <!-- Inspirations Section -->
+    <div id="inspirations" class="mt-5">
+      <h2>Inspirations</h2>
+      <hr />
+      <ul>
+        <li><a href="https://2024.igem.wiki/ju-krakow/human-practices">2024 JU-Krakow</a></li>
+        <li><a href="https://2024.igem.wiki/epfl/human-practices">2024 EPFL</a></li>
+        <li><a href="https://2024.igem.wiki/freiburg/human-practices">2024 Freiburg</a></li>
+        <li><a href="https://2024.igem.wiki/marburg/human-practices">2024 Marburg</a></li>
+        <li><a href="https://2024.igem.wiki/cjuh-jlu-china/human-practices">2024 CJUH-JLU-China</a></li>
+        <li><a href="https://2024.igem.wiki/stanford/human-practices">2024 Stanford</a></li>
+      </ul>
     </div>
   </div>
+</div>
 </div>
 
 <!-- JavaScript for Stakeholder Communication -->
 <script>
-function showStakeholder(stakeholderId) {
-  // Hide all stakeholder panels
-  document.querySelectorAll('.stakeholder-panel').forEach(panel => {
-    panel.classList.remove('active');
-  });
-  
-  // Remove active class from all photos
-  document.querySelectorAll('.stakeholder-photo').forEach(photo => {
-    photo.classList.remove('active');
-  });
-  
-  // Show selected stakeholder panel
-  document.getElementById(`stakeholder-${stakeholderId}-content`).classList.add('active');
-  
-  // Add active class to selected photo
-  event.currentTarget.classList.add('active');
-}
+  function showStakeholder(stakeholderId) {
+    // Hide all stakeholder panels
+    document.querySelectorAll('.stakeholder-panel').forEach(panel => {
+      panel.classList.remove('active');
+    });
 
-function toggleBox(boxId) {
-  const boxContent = document.getElementById(boxId);
-  const boxHeader = boxContent.previousElementSibling;
-  const icon = boxHeader.querySelector('.toggle-icon');
-  
-  if (boxContent.style.maxHeight) {
-    boxContent.style.maxHeight = null;
-    icon.textContent = '▼';
-  } else {
-    boxContent.style.maxHeight = boxContent.scrollHeight + "px";
-    icon.textContent = '▲';
+    // Remove active class from all photos
+    document.querySelectorAll('.stakeholder-photo').forEach(photo => {
+      photo.classList.remove('active');
+    });
+
+    // Show selected stakeholder panel
+    document.getElementById(`stakeholder-${stakeholderId}-content`).classList.add('active');
+
+    // Add active class to selected photo
+    event.currentTarget.classList.add('active');
   }
-}
+
+  function toggleBox(boxId) {
+    const boxContent = document.getElementById(boxId);
+    const boxHeader = boxContent.previousElementSibling;
+    const icon = boxHeader.querySelector('.toggle-icon');
+
+    if (boxContent.style.maxHeight) {
+      boxContent.style.maxHeight = null;
+      icon.textContent = '▼';
+    } else {
+      boxContent.style.maxHeight = boxContent.scrollHeight + "px";
+      icon.textContent = '▲';
+    }
+  }
 </script>
 
 {% endblock %}
