@@ -284,13 +284,49 @@ the world. Consider how the world affects your work and how your work affects th
             <h4 class="text-box-header mb-3">Collaboration Ideation</h4>
             <p class="mb-0">Add your City Spouts collaboration ideation content here...</p>
           </div>
-          <!-- What We Learned Text Box -->
-          <div class="rounded-text-box mt-3">
-            <h4 class="text-box-header mb-3">What we learned</h4>
-            <p class="mb-0">Add what you learned about City Spouts here...</p>
-          </div>
+                     <!-- What We Learned Text Box -->
+           <div class="rounded-text-box mt-3">
+             <h4 class="text-box-header mb-3">What we learned</h4>
+             <p class="mb-0">Add what you learned about City Spouts here...</p>
+           </div>
 
-        </div>
+           <!-- Photo/Video Slideshow -->
+           <div class="slideshow-container mt-4">
+             <h4 class="text-box-header mb-3">Photos & Videos</h4>
+             <div class="slideshow-wrapper">
+                               <div class="slideshow-track" id="city-spouts-slideshow">
+                  <div class="slide active">
+                    <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
+                         alt="City Spouts Photo 1" class="slideshow-image">
+                    <div class="slide-caption">City Spouts collaboration photo 1</div>
+                  </div>
+                  <div class="slide">
+                    <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
+                         alt="City Spouts Photo 2" class="slideshow-image">
+                    <div class="slide-caption">City Spouts collaboration photo 2</div>
+                  </div>
+                  <div class="slide">
+                    <!-- Example of how to add a video -->
+                    <!-- <video controls class="slideshow-video">
+                         <source src="{{ url_for('static', filename = 'videos/city-spouts-video.mp4') }}" type="video/mp4">
+                         Your browser does not support the video tag.
+                       </video> -->
+                    <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
+                         alt="City Spouts Photo 3" class="slideshow-image">
+                    <div class="slide-caption">City Spouts collaboration photo 3</div>
+                  </div>
+                </div>
+               <button class="slideshow-btn prev-btn" onclick="changeSlide('city-spouts-slideshow', -1)">❮</button>
+               <button class="slideshow-btn next-btn" onclick="changeSlide('city-spouts-slideshow', 1)">❯</button>
+               <div class="slideshow-dots">
+                 <span class="dot active" onclick="currentSlide('city-spouts-slideshow', 0)"></span>
+                 <span class="dot" onclick="currentSlide('city-spouts-slideshow', 1)"></span>
+                 <span class="dot" onclick="currentSlide('city-spouts-slideshow', 2)"></span>
+               </div>
+             </div>
+           </div>
+
+         </div>
       </div>
 
              <!-- Jordan Boys and Girls Subsection -->
@@ -310,13 +346,44 @@ the world. Consider how the world affects your work and how your work affects th
            <h4 class="text-box-header mb-3">Collaboration Ideation</h4>
            <p class="mb-0">Add your Jordan Boys and Girls collaboration ideation content here...</p>
          </div>
-         <!-- What We Learned Text Box -->
-         <div class="rounded-text-box mt-3">
-           <h4 class="text-box-header mb-3">What we learned</h4>
-           <p class="mb-0">Add what you learned about Jordan Boys and Girls here...</p>
-         </div>
+                   <!-- What We Learned Text Box -->
+          <div class="rounded-text-box mt-3">
+            <h4 class="text-box-header mb-3">What we learned</h4>
+            <p class="mb-0">Add what you learned about Jordan Boys and Girls here...</p>
+          </div>
 
-       </div>
+          <!-- Photo/Video Slideshow -->
+          <div class="slideshow-container mt-4">
+            <h4 class="text-box-header mb-3">Photos & Videos</h4>
+            <div class="slideshow-wrapper">
+              <div class="slideshow-track" id="jordan-boys-girls-slideshow">
+                <div class="slide active">
+                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
+                       alt="Jordan Boys and Girls Photo 1" class="slideshow-image">
+                  <div class="slide-caption">Jordan Boys and Girls collaboration photo 1</div>
+                </div>
+                <div class="slide">
+                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
+                       alt="Jordan Boys and Girls Photo 2" class="slideshow-image">
+                  <div class="slide-caption">Jordan Boys and Girls collaboration photo 2</div>
+                </div>
+                <div class="slide">
+                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
+                       alt="Jordan Boys and Girls Photo 3" class="slideshow-image">
+                  <div class="slide-caption">Jordan Boys and Girls collaboration photo 3</div>
+                </div>
+              </div>
+              <button class="slideshow-btn prev-btn" onclick="changeSlide('jordan-boys-girls-slideshow', -1)">❮</button>
+              <button class="slideshow-btn next-btn" onclick="changeSlide('jordan-boys-girls-slideshow', 1)">❯</button>
+              <div class="slideshow-dots">
+                <span class="dot active" onclick="currentSlide('jordan-boys-girls-slideshow', 0)"></span>
+                <span class="dot" onclick="currentSlide('jordan-boys-girls-slideshow', 1)"></span>
+                <span class="dot" onclick="currentSlide('jordan-boys-girls-slideshow', 2)"></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
 
              <!-- Student Organization Subsection -->
        <div id="student-organization" class="mt-4">
@@ -335,13 +402,44 @@ the world. Consider how the world affects your work and how your work affects th
            <h4 class="text-box-header mb-3">Collaboration Ideation</h4>
            <p class="mb-0">Add your Student Organization collaboration ideation content here...</p>
          </div>
-         <!-- What We Learned Text Box -->
-         <div class="rounded-text-box mt-3">
-           <h4 class="text-box-header mb-3">What we learned</h4>
-           <p class="mb-0">Add what you learned about Student Organization here...</p>
-         </div>
+                   <!-- What We Learned Text Box -->
+          <div class="rounded-text-box mt-3">
+            <h4 class="text-box-header mb-3">What we learned</h4>
+            <p class="mb-0">Add what you learned about Student Organization here...</p>
+          </div>
 
-       </div>
+          <!-- Photo/Video Slideshow -->
+          <div class="slideshow-container mt-4">
+            <h4 class="text-box-header mb-3">Photos & Videos</h4>
+            <div class="slideshow-wrapper">
+              <div class="slideshow-track" id="student-organization-slideshow">
+                <div class="slide active">
+                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
+                       alt="Student Organization Photo 1" class="slideshow-image">
+                  <div class="slide-caption">Student Organization collaboration photo 1</div>
+                </div>
+                <div class="slide">
+                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
+                       alt="Student Organization Photo 2" class="slideshow-image">
+                  <div class="slide-caption">Student Organization collaboration photo 2</div>
+                </div>
+                <div class="slide">
+                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
+                       alt="Student Organization Photo 3" class="slideshow-image">
+                  <div class="slide-caption">Student Organization collaboration photo 3</div>
+                </div>
+              </div>
+              <button class="slideshow-btn prev-btn" onclick="changeSlide('student-organization-slideshow', -1)">❮</button>
+              <button class="slideshow-btn next-btn" onclick="changeSlide('student-organization-slideshow', 1)">❯</button>
+              <div class="slideshow-dots">
+                <span class="dot active" onclick="currentSlide('student-organization-slideshow', 0)"></span>
+                <span class="dot" onclick="currentSlide('student-organization-slideshow', 1)"></span>
+                <span class="dot" onclick="currentSlide('student-organization-slideshow', 2)"></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
     </div>
 
     <!-- Surveying our Community Section -->
@@ -408,6 +506,69 @@ the world. Consider how the world affects your work and how your work affects th
       icon.textContent = '▲';
     }
   }
+
+  // Slideshow Functions
+  function changeSlide(slideshowId, direction) {
+    const slideshow = document.getElementById(slideshowId);
+    const slides = slideshow.querySelectorAll('.slide');
+    const dots = slideshow.parentElement.querySelectorAll('.dot');
+    let currentIndex = 0;
+
+    // Find current active slide
+    slides.forEach((slide, index) => {
+      if (slide.classList.contains('active')) {
+        currentIndex = index;
+      }
+    });
+
+    // Remove active class from current slide and dot
+    slides[currentIndex].classList.remove('active');
+    dots[currentIndex].classList.remove('active');
+
+    // Calculate new index
+    let newIndex = currentIndex + direction;
+    if (newIndex >= slides.length) {
+      newIndex = 0;
+    } else if (newIndex < 0) {
+      newIndex = slides.length - 1;
+    }
+
+    // Add active class to new slide and dot
+    slides[newIndex].classList.add('active');
+    dots[newIndex].classList.add('active');
+  }
+
+  function currentSlide(slideshowId, slideIndex) {
+    const slideshow = document.getElementById(slideshowId);
+    const slides = slideshow.querySelectorAll('.slide');
+    const dots = slideshow.parentElement.querySelectorAll('.dot');
+
+    // Remove active class from all slides and dots
+    slides.forEach(slide => slide.classList.remove('active'));
+    dots.forEach(dot => dot.classList.remove('active'));
+
+    // Add active class to selected slide and dot
+    slides[slideIndex].classList.add('active');
+    dots[slideIndex].classList.add('active');
+  }
+
+  // Auto-advance slideshows (optional)
+  function autoAdvanceSlideshows() {
+    const slideshowIds = ['city-spouts-slideshow', 'jordan-boys-girls-slideshow', 'student-organization-slideshow'];
+    
+    slideshowIds.forEach(slideshowId => {
+      const slideshow = document.getElementById(slideshowId);
+      if (slideshow) {
+        const slides = slideshow.querySelectorAll('.slide');
+        if (slides.length > 1) {
+          changeSlide(slideshowId, 1);
+        }
+      }
+    });
+  }
+
+  // Auto-advance every 5 seconds (optional - uncomment to enable)
+  // setInterval(autoAdvanceSlideshows, 5000);
 </script>
 
 {% endblock %}
