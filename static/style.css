@@ -87,3 +87,106 @@ footer a:hover { color: white; text-decoration: underline; }
 html {
     scroll-behavior: smooth;
 }
+
+/* Stakeholder Communication Styles */
+.stakeholder-photo-container {
+    text-align: center;
+}
+
+.stakeholder-photo {
+    display: inline-block;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 10px;
+    border-radius: 50%;
+    border: 3px solid transparent;
+}
+
+.stakeholder-photo:hover {
+    transform: scale(1.05);
+}
+
+.stakeholder-photo.active {
+    border-color: #45b06cff;
+    background-color: rgba(69, 176, 108, 0.1);
+}
+
+.stakeholder-photo img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.stakeholder-name {
+    margin-top: 10px;
+    font-weight: 600;
+    color: #333;
+}
+
+.stakeholder-panel {
+    display: none;
+    animation: fadeIn 0.3s ease;
+}
+
+.stakeholder-panel.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.collapsible-box {
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.box-header {
+    background-color: #f8f9fa;
+    padding: 15px 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+.box-header:hover {
+    background-color: #e9ecef;
+}
+
+.box-header h5 {
+    margin: 0;
+    color: #333;
+    font-weight: 600;
+}
+
+.box-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    padding: 0 20px;
+}
+
+.box-content p {
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+.box-content img {
+    margin: 15px 0;
+}
+
+.toggle-icon {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: #45b06cff;
+    transition: all 0.3s ease;
+}
