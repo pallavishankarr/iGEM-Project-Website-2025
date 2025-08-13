@@ -344,3 +344,307 @@ html {
 .dot.active, .dot:hover {
     background-color: #45b06cff;
 }
+
+/* Survey Cards Styles */
+.survey-card {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border: 2px solid #e9ecef;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.survey-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #45b06cff, #28a745);
+    border-radius: 20px 20px 0 0;
+}
+
+.survey-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    border-color: #45b06cff;
+}
+
+.card-icon {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.icon-text {
+    font-size: 3rem;
+    display: inline-block;
+    padding: 15px;
+    background: rgba(69, 176, 108, 0.1);
+    border-radius: 50%;
+    border: 3px solid rgba(69, 176, 108, 0.2);
+}
+
+.card-title {
+    font-family: 'Arbutus Slab', serif;
+    color: #45b06cff;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+/* Goals Card Specific Styles */
+.goal-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 12px;
+    border-left: 4px solid #45b06cff;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+.goal-item:hover {
+    background: rgba(255, 255, 255, 0.9);
+    transform: translateX(5px);
+}
+
+.goal-item.expanded {
+    background: rgba(255, 255, 255, 0.95);
+    border-left-width: 6px;
+}
+
+.goal-expand-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: 'Barlow', sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    color: #45b06cff;
+    transition: all 0.3s ease;
+}
+
+.goal-item.expanded .goal-expand-icon {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+.goal-details {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    margin-bottom: 15px;
+}
+
+.goal-details.expanded {
+    max-height: 300px;
+}
+
+.goal-details-content {
+    background: rgba(69, 176, 108, 0.05);
+    border: 1px solid rgba(69, 176, 108, 0.2);
+    border-radius: 10px;
+    padding: 15px;
+    margin-left: 45px;
+}
+
+.goal-details-content p {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 400;
+    color: #333;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.goal-details-content ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.goal-details-content li {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 400;
+    color: #555;
+    margin-bottom: 5px;
+    line-height: 1.4;
+}
+
+.goal-number {
+    background: #45b06cff;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 14px;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.goal-text {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 400;
+    color: #333;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* Audience Card Specific Styles */
+.audience-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    transition: all 0.4s ease;
+}
+
+.audience-item {
+    text-align: center;
+    padding: 15px 10px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 12px;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+.audience-item:hover {
+    background: rgba(255, 255, 255, 0.9);
+    border-color: #45b06cff;
+    transform: scale(1.05);
+}
+
+.audience-icon {
+    font-size: 2rem;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.audience-label {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 500;
+    color: #333;
+    font-size: 0.9rem;
+    line-height: 1.3;
+    margin: 0;
+}
+
+/* Audience Detail View Styles */
+.audience-detail-view {
+    display: none;
+    background: rgba(255, 255, 255, 0.95);
+    border: 2px solid #45b06cff;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    animation: slideIn 0.4s ease;
+}
+
+.audience-detail-view.active {
+    display: block;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.audience-detail-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid rgba(69, 176, 108, 0.2);
+    position: relative;
+}
+
+.audience-detail-icon {
+    font-size: 2.5rem;
+    margin-right: 15px;
+}
+
+.audience-detail-header h5 {
+    font-family: 'Arbutus Slab', serif;
+    color: #45b06cff;
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+    flex-grow: 1;
+}
+
+.close-btn {
+    background: #45b06cff;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.close-btn:hover {
+    background: #28a745;
+    transform: scale(1.1);
+}
+
+.audience-detail-content {
+    font-family: 'Barlow', sans-serif;
+    font-weight: 400;
+    color: #333;
+    line-height: 1.6;
+}
+
+.audience-detail-content p {
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.audience-detail-content ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.audience-detail-content li {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .audience-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .survey-card {
+        padding: 20px;
+    }
+    
+    .icon-text {
+        font-size: 2.5rem;
+        padding: 12px;
+    }
+}

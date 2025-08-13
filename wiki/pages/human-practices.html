@@ -443,6 +443,173 @@ the world. Consider how the world affects your work and how your work affects th
       <h2>Surveying our Community</h2>
       <hr />
       <p>Add your community surveying content here...</p>
+      
+      <!-- Goals and Audience Section -->
+      <div class="row mt-4">
+        <!-- Goals Card -->
+        <div class="col-lg-6 mb-4">
+          <div class="survey-card goals-card">
+            <div class="card-icon">
+              <span class="icon-text">🎯</span>
+            </div>
+            <div class="card-content">
+              <h4 class="card-title">Goals</h4>
+                             <div class="goal-item" onclick="toggleGoal(1)">
+                 <div class="goal-number">1</div>
+                 <div class="goal-text">Understand community needs and concerns</div>
+                 <div class="goal-expand-icon">▼</div>
+               </div>
+               <div class="goal-details" id="goal-1">
+                 <div class="goal-details-content">
+                   <p>We conducted comprehensive surveys and interviews to understand what matters most to our community. This included:</p>
+                   <ul>
+                     <li>Environmental concerns and priorities</li>
+                     <li>Health and safety considerations</li>
+                     <li>Economic impact expectations</li>
+                     <li>Educational outreach preferences</li>
+                   </ul>
+                 </div>
+               </div>
+               
+               <div class="goal-item" onclick="toggleGoal(2)">
+                 <div class="goal-number">2</div>
+                 <div class="goal-text">Identify key stakeholders and their perspectives</div>
+                 <div class="goal-expand-icon">▼</div>
+               </div>
+               <div class="goal-details" id="goal-2">
+                 <div class="goal-details-content">
+                   <p>Through our stakeholder analysis, we identified and engaged with:</p>
+                   <ul>
+                     <li>Local government officials and policymakers</li>
+                     <li>Environmental advocacy groups</li>
+                     <li>Healthcare professionals and researchers</li>
+                     <li>Community leaders and educators</li>
+                   </ul>
+                 </div>
+               </div>
+               
+               <div class="goal-item" onclick="toggleGoal(3)">
+                 <div class="goal-number">3</div>
+                 <div class="goal-text">Gather feedback on project direction</div>
+                 <div class="goal-expand-icon">▼</div>
+               </div>
+               <div class="goal-details" id="goal-3">
+                 <div class="goal-details-content">
+                   <p>Based on community feedback, we refined our project to focus on:</p>
+                   <ul>
+                     <li>Sustainable and accessible solutions</li>
+                     <li>Clear communication and transparency</li>
+                     <li>Local implementation strategies</li>
+                     <li>Long-term impact assessment</li>
+                   </ul>
+                 </div>
+               </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Audience Card -->
+        <div class="col-lg-6 mb-4">
+          <div class="survey-card audience-card">
+            <div class="card-icon">
+              <span class="icon-text">👥</span>
+            </div>
+            <div class="card-content">
+              <h4 class="card-title">Audience</h4>
+                                            <div class="audience-grid" id="audience-grid">
+                  <div class="audience-item" onclick="showAudienceDetail(1)">
+                    <div class="audience-icon">🏥</div>
+                    <div class="audience-label">Healthcare Professionals</div>
+                  </div>
+                  
+                  <div class="audience-item" onclick="showAudienceDetail(2)">
+                    <div class="audience-icon">🎓</div>
+                    <div class="audience-label">Students & Educators</div>
+                  </div>
+                  
+                  <div class="audience-item" onclick="showAudienceDetail(3)">
+                    <div class="audience-icon">🏢</div>
+                    <div class="audience-label">Industry Experts</div>
+                  </div>
+                  
+                  <div class="audience-item" onclick="showAudienceDetail(4)">
+                    <div class="audience-icon">🌍</div>
+                    <div class="audience-label">General Public</div>
+                  </div>
+                </div>
+                
+                <!-- Audience Detail Views -->
+                <div class="audience-detail-view" id="audience-detail-1">
+                  <div class="audience-detail-header">
+                    <div class="audience-detail-icon">🏥</div>
+                    <h5>Healthcare Professionals</h5>
+                    <button class="close-btn" onclick="hideAudienceDetail()">✕</button>
+                  </div>
+                  <div class="audience-detail-content">
+                    <p>We engaged with doctors, nurses, researchers, and public health officials to understand:</p>
+                    <ul>
+                      <li>Clinical applications and safety protocols</li>
+                      <li>Regulatory compliance requirements</li>
+                      <li>Patient care integration strategies</li>
+                      <li>Healthcare system implementation challenges</li>
+                    </ul>
+                  </div>
+                </div>
+                
+                <div class="audience-detail-view" id="audience-detail-2">
+                  <div class="audience-detail-header">
+                    <div class="audience-detail-icon">🎓</div>
+                    <h5>Students & Educators</h5>
+                    <button class="close-btn" onclick="hideAudienceDetail()">✕</button>
+                  </div>
+                  <div class="audience-detail-content">
+                    <p>Educational outreach focused on:</p>
+                    <ul>
+                      <li>Curriculum integration opportunities</li>
+                      <li>Hands-on learning experiences</li>
+                      <li>STEM education enhancement</li>
+                      <li>Future career pathway development</li>
+                    </ul>
+                  </div>
+                </div>
+                
+                <div class="audience-detail-view" id="audience-detail-3">
+                  <div class="audience-detail-header">
+                    <div class="audience-detail-icon">🏢</div>
+                    <h5>Industry Experts</h5>
+                    <button class="close-btn" onclick="hideAudienceDetail()">✕</button>
+                  </div>
+                  <div class="audience-detail-content">
+                    <p>Industry collaboration explored:</p>
+                    <ul>
+                      <li>Commercialization pathways</li>
+                      <li>Manufacturing and scaling considerations</li>
+                      <li>Market analysis and demand assessment</li>
+                      <li>Partnership and investment opportunities</li>
+                    </ul>
+                  </div>
+                </div>
+                
+                <div class="audience-detail-view" id="audience-detail-4">
+                  <div class="audience-detail-header">
+                    <div class="audience-detail-icon">🌍</div>
+                    <h5>General Public</h5>
+                    <button class="close-btn" onclick="hideAudienceDetail()">✕</button>
+                  </div>
+                  <div class="audience-detail-content">
+                    <p>Public engagement addressed:</p>
+                    <ul>
+                      <li>Accessibility and affordability concerns</li>
+                      <li>Environmental impact awareness</li>
+                      <li>Community benefit distribution</li>
+                      <li>Transparency and trust building</li>
+                    </ul>
+                  </div>
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
 
     <!-- Ethical Considerations & Risk Analysis Section -->
@@ -565,6 +732,34 @@ the world. Consider how the world affects your work and how your work affects th
 
   // Auto-advance every 5 seconds (optional - uncomment to enable)
   // setInterval(autoAdvanceSlideshows, 5000);
+
+  // Survey Card Functions
+  function toggleGoal(goalId) {
+    const goalItem = event.currentTarget;
+    const goalDetails = document.getElementById(`goal-${goalId}`);
+    
+    // Toggle expanded state
+    goalItem.classList.toggle('expanded');
+    goalDetails.classList.toggle('expanded');
+  }
+
+  function showAudienceDetail(audienceId) {
+    // Hide the grid
+    document.getElementById('audience-grid').style.display = 'none';
+    
+    // Show the selected detail view
+    document.getElementById(`audience-detail-${audienceId}`).classList.add('active');
+  }
+  
+  function hideAudienceDetail() {
+    // Hide all detail views
+    document.querySelectorAll('.audience-detail-view').forEach(view => {
+      view.classList.remove('active');
+    });
+    
+    // Show the grid again
+    document.getElementById('audience-grid').style.display = 'grid';
+  }
 </script>
 
 {% endblock %}
