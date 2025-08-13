@@ -11,13 +11,13 @@
       <span class="navbar-toggler-icon"></span>
     </button>
 
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ml-auto left-aligned">
+    <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+      <ul class="navbar-nav">
         
         <!-- TEAM -->
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" id="navbar-team" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Team
+            Teamy
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbar-team">
             <li><a class="dropdown-item" href="{{ url_for('pages', page='members') }}">Members</a></li>
@@ -64,17 +64,6 @@
           </ul>
         </li>
 
-        <!-- HUMAN PRACTICES -->
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" id="navbar-human-practices" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Human Practices
-          </a>
-          <ul class="dropdown-menu" aria-labelledby="navbar-human-practices">
-            <li><a class="dropdown-item" href="{{ url_for('pages', page='human-practices') }}">Integrated Human Practices</a></li>
-            <li><a class="dropdown-item" href="{{ url_for('pages', page='education') }}">Education</a></li>
-          </ul>
-        </li>
-
         <!-- ENGAGEMENT -->
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" id="navbar-engagement" role="button" data-bs-toggle="dropdown" aria-expanded="false">
@@ -82,6 +71,8 @@
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbar-engagement">
             <li><a class="dropdown-item" href="{{ url_for('pages', page='entrepreneurship') }}">Entrepreneurship</a></li>
+            <li><a class="dropdown-item" href="{{ url_for('pages', page='human-practices') }}">Human Practices</a></li>
+            <li><a class="dropdown-item" href="{{ url_for('pages', page='education') }}">Education</a></li>
             <li><a class="dropdown-item" href="{{ url_for('pages', page='inclusivity') }}">Inclusivity</a></li>
             <li><a class="dropdown-item" href="{{ url_for('pages', page='sustainability') }}">Sustainability</a></li>
           </ul>
@@ -90,4 +81,4 @@
       </ul>
     </div>
   </div>
-</nav>
+</nav> 
