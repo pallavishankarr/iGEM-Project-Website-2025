@@ -76,11 +76,34 @@ footer a:hover { color: white; text-decoration: underline; }
 .nav-link {
     color: #6c757d;
     transition: all 0.3s ease;
+    position: relative;
 }
 
 .nav-link:hover {
     color: #45b06cff !important;
     transform: translateX(5px);
+}
+
+.nav-link.active {
+    color: #45b06cff !important;
+    font-weight: 600;
+    background-color: rgba(69, 176, 108, 0.1);
+    border-radius: 6px;
+    padding: 4px 8px;
+    margin: -4px -8px;
+    transform: translateX(5px);
+}
+
+.nav-link.active::before {
+    content: '';
+    position: absolute;
+    left: -10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 20px;
+    background-color: #45b06cff;
+    border-radius: 2px;
 }
 
 /* Smooth scrolling for anchor links */

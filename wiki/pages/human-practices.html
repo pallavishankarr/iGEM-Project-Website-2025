@@ -50,8 +50,8 @@ the world. Consider how the world affects your work and how your work affects th
             <a class="nav-link py-1 px-0 text-decoration-none" href="#surveying-our-community">
               <small>Surveying our Community</small>
             </a>
-            <a class="nav-link py-1 px-0 text-decoration-none" href="#ethical-considerations">
-              <small>Ethical Considerations & Risk Analysis</small>
+            <a class="nav-link py-1 px-0 text-decoration-none" href="#risk-analysis">
+              <small>Risk Analysis</small>
             </a>
           </nav>
         </div>
@@ -284,158 +284,159 @@ the world. Consider how the world affects your work and how your work affects th
             <h4 class="text-box-header mb-3">Collaboration Ideation</h4>
             <p class="mb-0">Add your City Spouts collaboration ideation content here...</p>
           </div>
-                     <!-- What We Learned Text Box -->
-           <div class="rounded-text-box mt-3">
-             <h4 class="text-box-header mb-3">What we learned</h4>
-             <p class="mb-0">Add what you learned about City Spouts here...</p>
-           </div>
+          <!-- What We Learned Text Box -->
+          <div class="rounded-text-box mt-3">
+            <h4 class="text-box-header mb-3">What we learned</h4>
+            <p class="mb-0">Add what you learned about City Spouts here...</p>
+          </div>
 
-           <!-- Photo/Video Slideshow -->
-           <div class="slideshow-container mt-4">
-             <h4 class="text-box-header mb-3">Photos & Videos</h4>
-             <div class="slideshow-wrapper">
-                               <div class="slideshow-track" id="city-spouts-slideshow">
-                  <div class="slide active">
-                    <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                         alt="City Spouts Photo 1" class="slideshow-image">
-                    <div class="slide-caption">City Spouts collaboration photo 1</div>
-                  </div>
-                  <div class="slide">
-                    <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                         alt="City Spouts Photo 2" class="slideshow-image">
-                    <div class="slide-caption">City Spouts collaboration photo 2</div>
-                  </div>
-                  <div class="slide">
-
-                    <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                         alt="City Spouts Photo 3" class="slideshow-image">
-                    <div class="slide-caption">City Spouts collaboration photo 3</div>
-                  </div>
+          <!-- Photo/Video Slideshow -->
+          <div class="slideshow-container mt-4">
+            <h4 class="text-box-header mb-3">Photos & Videos</h4>
+            <div class="slideshow-wrapper">
+              <div class="slideshow-track" id="city-spouts-slideshow">
+                <div class="slide active">
+                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" alt="City Spouts Photo 1"
+                    class="slideshow-image">
+                  <div class="slide-caption">City Spouts collaboration photo 1</div>
                 </div>
-               <button class="slideshow-btn prev-btn" onclick="changeSlide('city-spouts-slideshow', -1)">❮</button>
-               <button class="slideshow-btn next-btn" onclick="changeSlide('city-spouts-slideshow', 1)">❯</button>
-               <div class="slideshow-dots">
-                 <span class="dot active" onclick="currentSlide('city-spouts-slideshow', 0)"></span>
-                 <span class="dot" onclick="currentSlide('city-spouts-slideshow', 1)"></span>
-                 <span class="dot" onclick="currentSlide('city-spouts-slideshow', 2)"></span>
-               </div>
-             </div>
-           </div>
+                <div class="slide">
+                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" alt="City Spouts Photo 2"
+                    class="slideshow-image">
+                  <div class="slide-caption">City Spouts collaboration photo 2</div>
+                </div>
+                <div class="slide">
 
-         </div>
+                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" alt="City Spouts Photo 3"
+                    class="slideshow-image">
+                  <div class="slide-caption">City Spouts collaboration photo 3</div>
+                </div>
+              </div>
+              <button class="slideshow-btn prev-btn" onclick="changeSlide('city-spouts-slideshow', -1)">❮</button>
+              <button class="slideshow-btn next-btn" onclick="changeSlide('city-spouts-slideshow', 1)">❯</button>
+              <div class="slideshow-dots">
+                <span class="dot active" onclick="currentSlide('city-spouts-slideshow', 0)"></span>
+                <span class="dot" onclick="currentSlide('city-spouts-slideshow', 1)"></span>
+                <span class="dot" onclick="currentSlide('city-spouts-slideshow', 2)"></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
       </div>
 
-             <!-- Jordan Boys and Girls Subsection -->
-       <div id="jordan-boys-girls" class="mt-4">
-         <h3>Jordan Boys and Girls</h3>
-         <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
-           alt="Jordan Boys and Girls Group Photo" class="img-fluid rounded shadow"
-           style="max-width: 100%; height: auto; max-height: 400px;">
+      <!-- Jordan Boys and Girls Subsection -->
+      <div id="jordan-boys-girls" class="mt-4">
+        <h3>Jordan Boys and Girls</h3>
+        <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
+          alt="Jordan Boys and Girls Group Photo" class="img-fluid rounded shadow"
+          style="max-width: 100%; height: auto; max-height: 400px;">
 
-         <!-- Overview Text Box -->
-         <div class="rounded-text-box mt-3">
-           <h4 class="text-box-header mb-3">Overview</h4>
-           <p class="mb-0">Add your Jordan Boys and Girls overview content here...</p>
-         </div>
-         <!-- Collaboration Ideation Text Box -->
-         <div class="rounded-text-box mt-3">
-           <h4 class="text-box-header mb-3">Collaboration Ideation</h4>
-           <p class="mb-0">Add your Jordan Boys and Girls collaboration ideation content here...</p>
-         </div>
-                   <!-- What We Learned Text Box -->
-          <div class="rounded-text-box mt-3">
-            <h4 class="text-box-header mb-3">What we learned</h4>
-            <p class="mb-0">Add what you learned about Jordan Boys and Girls here...</p>
-          </div>
-
-          <!-- Photo/Video Slideshow -->
-          <div class="slideshow-container mt-4">
-            <h4 class="text-box-header mb-3">Photos & Videos</h4>
-            <div class="slideshow-wrapper">
-              <div class="slideshow-track" id="jordan-boys-girls-slideshow">
-                <div class="slide active">
-                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                       alt="Jordan Boys and Girls Photo 1" class="slideshow-image">
-                  <div class="slide-caption">Jordan Boys and Girls collaboration photo 1</div>
-                </div>
-                <div class="slide">
-                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                       alt="Jordan Boys and Girls Photo 2" class="slideshow-image">
-                  <div class="slide-caption">Jordan Boys and Girls collaboration photo 2</div>
-                </div>
-                <div class="slide">
-                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                       alt="Jordan Boys and Girls Photo 3" class="slideshow-image">
-                  <div class="slide-caption">Jordan Boys and Girls collaboration photo 3</div>
-                </div>
-              </div>
-              <button class="slideshow-btn prev-btn" onclick="changeSlide('jordan-boys-girls-slideshow', -1)">❮</button>
-              <button class="slideshow-btn next-btn" onclick="changeSlide('jordan-boys-girls-slideshow', 1)">❯</button>
-              <div class="slideshow-dots">
-                <span class="dot active" onclick="currentSlide('jordan-boys-girls-slideshow', 0)"></span>
-                <span class="dot" onclick="currentSlide('jordan-boys-girls-slideshow', 1)"></span>
-                <span class="dot" onclick="currentSlide('jordan-boys-girls-slideshow', 2)"></span>
-              </div>
-            </div>
-          </div>
-
+        <!-- Overview Text Box -->
+        <div class="rounded-text-box mt-3">
+          <h4 class="text-box-header mb-3">Overview</h4>
+          <p class="mb-0">Add your Jordan Boys and Girls overview content here...</p>
+        </div>
+        <!-- Collaboration Ideation Text Box -->
+        <div class="rounded-text-box mt-3">
+          <h4 class="text-box-header mb-3">Collaboration Ideation</h4>
+          <p class="mb-0">Add your Jordan Boys and Girls collaboration ideation content here...</p>
+        </div>
+        <!-- What We Learned Text Box -->
+        <div class="rounded-text-box mt-3">
+          <h4 class="text-box-header mb-3">What we learned</h4>
+          <p class="mb-0">Add what you learned about Jordan Boys and Girls here...</p>
         </div>
 
-             <!-- Student Organization Subsection -->
-       <div id="student-organization" class="mt-4">
-         <h3>Student Organization</h3>
-         <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
-           alt="Student Organization Group Photo" class="img-fluid rounded shadow"
-           style="max-width: 100%; height: auto; max-height: 400px;">
-
-         <!-- Overview Text Box -->
-         <div class="rounded-text-box mt-3">
-           <h4 class="text-box-header mb-3">Overview</h4>
-           <p class="mb-0">Add your Student Organization overview content here...</p>
-         </div>
-         <!-- Collaboration Ideation Text Box -->
-         <div class="rounded-text-box mt-3">
-           <h4 class="text-box-header mb-3">Collaboration Ideation</h4>
-           <p class="mb-0">Add your Student Organization collaboration ideation content here...</p>
-         </div>
-                   <!-- What We Learned Text Box -->
-          <div class="rounded-text-box mt-3">
-            <h4 class="text-box-header mb-3">What we learned</h4>
-            <p class="mb-0">Add what you learned about Student Organization here...</p>
-          </div>
-
-          <!-- Photo/Video Slideshow -->
-          <div class="slideshow-container mt-4">
-            <h4 class="text-box-header mb-3">Photos & Videos</h4>
-            <div class="slideshow-wrapper">
-              <div class="slideshow-track" id="student-organization-slideshow">
-                <div class="slide active">
-                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                       alt="Student Organization Photo 1" class="slideshow-image">
-                  <div class="slide-caption">Student Organization collaboration photo 1</div>
-                </div>
-                <div class="slide">
-                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                       alt="Student Organization Photo 2" class="slideshow-image">
-                  <div class="slide-caption">Student Organization collaboration photo 2</div>
-                </div>
-                <div class="slide">
-                  <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                       alt="Student Organization Photo 3" class="slideshow-image">
-                  <div class="slide-caption">Student Organization collaboration photo 3</div>
-                </div>
+        <!-- Photo/Video Slideshow -->
+        <div class="slideshow-container mt-4">
+          <h4 class="text-box-header mb-3">Photos & Videos</h4>
+          <div class="slideshow-wrapper">
+            <div class="slideshow-track" id="jordan-boys-girls-slideshow">
+              <div class="slide active">
+                <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
+                  alt="Jordan Boys and Girls Photo 1" class="slideshow-image">
+                <div class="slide-caption">Jordan Boys and Girls collaboration photo 1</div>
               </div>
-              <button class="slideshow-btn prev-btn" onclick="changeSlide('student-organization-slideshow', -1)">❮</button>
-              <button class="slideshow-btn next-btn" onclick="changeSlide('student-organization-slideshow', 1)">❯</button>
-              <div class="slideshow-dots">
-                <span class="dot active" onclick="currentSlide('student-organization-slideshow', 0)"></span>
-                <span class="dot" onclick="currentSlide('student-organization-slideshow', 1)"></span>
-                <span class="dot" onclick="currentSlide('student-organization-slideshow', 2)"></span>
+              <div class="slide">
+                <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
+                  alt="Jordan Boys and Girls Photo 2" class="slideshow-image">
+                <div class="slide-caption">Jordan Boys and Girls collaboration photo 2</div>
+              </div>
+              <div class="slide">
+                <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
+                  alt="Jordan Boys and Girls Photo 3" class="slideshow-image">
+                <div class="slide-caption">Jordan Boys and Girls collaboration photo 3</div>
               </div>
             </div>
+            <button class="slideshow-btn prev-btn" onclick="changeSlide('jordan-boys-girls-slideshow', -1)">❮</button>
+            <button class="slideshow-btn next-btn" onclick="changeSlide('jordan-boys-girls-slideshow', 1)">❯</button>
+            <div class="slideshow-dots">
+              <span class="dot active" onclick="currentSlide('jordan-boys-girls-slideshow', 0)"></span>
+              <span class="dot" onclick="currentSlide('jordan-boys-girls-slideshow', 1)"></span>
+              <span class="dot" onclick="currentSlide('jordan-boys-girls-slideshow', 2)"></span>
+            </div>
           </div>
-
         </div>
+
+      </div>
+
+      <!-- Student Organization Subsection -->
+      <div id="student-organization" class="mt-4">
+        <h3>Student Organization</h3>
+        <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
+          alt="Student Organization Group Photo" class="img-fluid rounded shadow"
+          style="max-width: 100%; height: auto; max-height: 400px;">
+
+        <!-- Overview Text Box -->
+        <div class="rounded-text-box mt-3">
+          <h4 class="text-box-header mb-3">Overview</h4>
+          <p class="mb-0">Add your Student Organization overview content here...</p>
+        </div>
+        <!-- Collaboration Ideation Text Box -->
+        <div class="rounded-text-box mt-3">
+          <h4 class="text-box-header mb-3">Collaboration Ideation</h4>
+          <p class="mb-0">Add your Student Organization collaboration ideation content here...</p>
+        </div>
+        <!-- What We Learned Text Box -->
+        <div class="rounded-text-box mt-3">
+          <h4 class="text-box-header mb-3">What we learned</h4>
+          <p class="mb-0">Add what you learned about Student Organization here...</p>
+        </div>
+
+        <!-- Photo/Video Slideshow -->
+        <div class="slideshow-container mt-4">
+          <h4 class="text-box-header mb-3">Photos & Videos</h4>
+          <div class="slideshow-wrapper">
+            <div class="slideshow-track" id="student-organization-slideshow">
+              <div class="slide active">
+                <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
+                  alt="Student Organization Photo 1" class="slideshow-image">
+                <div class="slide-caption">Student Organization collaboration photo 1</div>
+              </div>
+              <div class="slide">
+                <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
+                  alt="Student Organization Photo 2" class="slideshow-image">
+                <div class="slide-caption">Student Organization collaboration photo 2</div>
+              </div>
+              <div class="slide">
+                <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}"
+                  alt="Student Organization Photo 3" class="slideshow-image">
+                <div class="slide-caption">Student Organization collaboration photo 3</div>
+              </div>
+            </div>
+            <button class="slideshow-btn prev-btn"
+              onclick="changeSlide('student-organization-slideshow', -1)">❮</button>
+            <button class="slideshow-btn next-btn" onclick="changeSlide('student-organization-slideshow', 1)">❯</button>
+            <div class="slideshow-dots">
+              <span class="dot active" onclick="currentSlide('student-organization-slideshow', 0)"></span>
+              <span class="dot" onclick="currentSlide('student-organization-slideshow', 1)"></span>
+              <span class="dot" onclick="currentSlide('student-organization-slideshow', 2)"></span>
+            </div>
+          </div>
+        </div>
+
+      </div>
     </div>
 
     <!-- Surveying our Community Section -->
@@ -443,7 +444,7 @@ the world. Consider how the world affects your work and how your work affects th
       <h2>Surveying our Community</h2>
       <hr />
       <p>Add your community surveying content here...</p>
-      
+
       <!-- Goals and Audience Section -->
       <div class="row mt-4">
         <!-- Goals Card -->
@@ -454,60 +455,61 @@ the world. Consider how the world affects your work and how your work affects th
             </div>
             <div class="card-content">
               <h4 class="card-title">Goals</h4>
-                             <div class="goal-item" onclick="toggleGoal(1)">
-                 <div class="goal-number">1</div>
-                 <div class="goal-text">Understand community needs and concerns</div>
-                 <div class="goal-expand-icon">▼</div>
-               </div>
-               <div class="goal-details" id="goal-1">
-                 <div class="goal-details-content">
-                   <p>We conducted comprehensive surveys and interviews to understand what matters most to our community. This included:</p>
-                   <ul>
-                     <li>Environmental concerns and priorities</li>
-                     <li>Health and safety considerations</li>
-                     <li>Economic impact expectations</li>
-                     <li>Educational outreach preferences</li>
-                   </ul>
-                 </div>
-               </div>
-               
-               <div class="goal-item" onclick="toggleGoal(2)">
-                 <div class="goal-number">2</div>
-                 <div class="goal-text">Identify key stakeholders and their perspectives</div>
-                 <div class="goal-expand-icon">▼</div>
-               </div>
-               <div class="goal-details" id="goal-2">
-                 <div class="goal-details-content">
-                   <p>Through our stakeholder analysis, we identified and engaged with:</p>
-                   <ul>
-                     <li>Local government officials and policymakers</li>
-                     <li>Environmental advocacy groups</li>
-                     <li>Healthcare professionals and researchers</li>
-                     <li>Community leaders and educators</li>
-                   </ul>
-                 </div>
-               </div>
-               
-               <div class="goal-item" onclick="toggleGoal(3)">
-                 <div class="goal-number">3</div>
-                 <div class="goal-text">Gather feedback on project direction</div>
-                 <div class="goal-expand-icon">▼</div>
-               </div>
-               <div class="goal-details" id="goal-3">
-                 <div class="goal-details-content">
-                   <p>Based on community feedback, we refined our project to focus on:</p>
-                   <ul>
-                     <li>Sustainable and accessible solutions</li>
-                     <li>Clear communication and transparency</li>
-                     <li>Local implementation strategies</li>
-                     <li>Long-term impact assessment</li>
-                   </ul>
-                 </div>
-               </div>
+              <div class="goal-item" onclick="toggleGoal(1)">
+                <div class="goal-number">1</div>
+                <div class="goal-text">Goal 1</div>
+                <div class="goal-expand-icon">▼</div>
+              </div>
+              <div class="goal-details" id="goal-1">
+                <div class="goal-details-content">
+                  <p>We conducted comprehensive surveys and interviews to understand what matters most to our community.
+                    This included:</p>
+                  <ul>
+                    <li>Environmental concerns and priorities</li>
+                    <li>Health and safety considerations</li>
+                    <li>Economic impact expectations</li>
+                    <li>Educational outreach preferences</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="goal-item" onclick="toggleGoal(2)">
+                <div class="goal-number">2</div>
+                <div class="goal-text">Identify key stakeholders and their perspectives</div>
+                <div class="goal-expand-icon">▼</div>
+              </div>
+              <div class="goal-details" id="goal-2">
+                <div class="goal-details-content">
+                  <p>Through our stakeholder analysis, we identified and engaged with:</p>
+                  <ul>
+                    <li>Local government officials and policymakers</li>
+                    <li>Environmental advocacy groups</li>
+                    <li>Healthcare professionals and researchers</li>
+                    <li>Community leaders and educators</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="goal-item" onclick="toggleGoal(3)">
+                <div class="goal-number">3</div>
+                <div class="goal-text">Gather feedback on project direction</div>
+                <div class="goal-expand-icon">▼</div>
+              </div>
+              <div class="goal-details" id="goal-3">
+                <div class="goal-details-content">
+                  <p>Based on community feedback, we refined our project to focus on:</p>
+                  <ul>
+                    <li>Sustainable and accessible solutions</li>
+                    <li>Clear communication and transparency</li>
+                    <li>Local implementation strategies</li>
+                    <li>Long-term impact assessment</li>
+                  </ul>
+                </div>
+              </div>
             </div>
           </div>
         </div>
-        
+
         <!-- Audience Card -->
         <div class="col-lg-6 mb-4">
           <div class="survey-card audience-card">
@@ -516,121 +518,145 @@ the world. Consider how the world affects your work and how your work affects th
             </div>
             <div class="card-content">
               <h4 class="card-title">Audience</h4>
-                                            <div class="audience-grid" id="audience-grid">
-                  <div class="audience-item" onclick="showAudienceDetail(1)">
-                    <div class="audience-icon">🏥</div>
-                    <div class="audience-label">Healthcare Professionals</div>
-                  </div>
-                  
-                  <div class="audience-item" onclick="showAudienceDetail(2)">
-                    <div class="audience-icon">🎓</div>
-                    <div class="audience-label">Students & Educators</div>
-                  </div>
-                  
-                  <div class="audience-item" onclick="showAudienceDetail(3)">
-                    <div class="audience-icon">🏢</div>
-                    <div class="audience-label">Industry Experts</div>
-                  </div>
-                  
-                  <div class="audience-item" onclick="showAudienceDetail(4)">
-                    <div class="audience-icon">🌍</div>
-                    <div class="audience-label">General Public</div>
-                  </div>
+              <div class="audience-grid" id="audience-grid">
+                <div class="audience-item" onclick="showAudienceDetail(1)">
+                  <div class="audience-icon">🏥</div>
+                  <div class="audience-label">Healthcare Professionals</div>
                 </div>
-                
-                <!-- Audience Detail Views -->
-                <div class="audience-detail-view" id="audience-detail-1">
-                  <div class="audience-detail-header">
-                    <div class="audience-detail-icon">🏥</div>
-                    <h5>Healthcare Professionals</h5>
-                    <button class="close-btn" onclick="hideAudienceDetail()">✕</button>
-                  </div>
-                  <div class="audience-detail-content">
-                    <p>We engaged with doctors, nurses, researchers, and public health officials to understand:</p>
-                    <ul>
-                      <li>Clinical applications and safety protocols</li>
-                      <li>Regulatory compliance requirements</li>
-                      <li>Patient care integration strategies</li>
-                      <li>Healthcare system implementation challenges</li>
-                    </ul>
-                  </div>
+
+                <div class="audience-item" onclick="showAudienceDetail(2)">
+                  <div class="audience-icon">🎓</div>
+                  <div class="audience-label">Students & Educators</div>
                 </div>
-                
-                <div class="audience-detail-view" id="audience-detail-2">
-                  <div class="audience-detail-header">
-                    <div class="audience-detail-icon">🎓</div>
-                    <h5>Students & Educators</h5>
-                    <button class="close-btn" onclick="hideAudienceDetail()">✕</button>
-                  </div>
-                  <div class="audience-detail-content">
-                    <p>Educational outreach focused on:</p>
-                    <ul>
-                      <li>Curriculum integration opportunities</li>
-                      <li>Hands-on learning experiences</li>
-                      <li>STEM education enhancement</li>
-                      <li>Future career pathway development</li>
-                    </ul>
-                  </div>
+
+                <div class="audience-item" onclick="showAudienceDetail(3)">
+                  <div class="audience-icon">🏢</div>
+                  <div class="audience-label">Industry Experts</div>
                 </div>
-                
-                <div class="audience-detail-view" id="audience-detail-3">
-                  <div class="audience-detail-header">
-                    <div class="audience-detail-icon">🏢</div>
-                    <h5>Industry Experts</h5>
-                    <button class="close-btn" onclick="hideAudienceDetail()">✕</button>
-                  </div>
-                  <div class="audience-detail-content">
-                    <p>Industry collaboration explored:</p>
-                    <ul>
-                      <li>Commercialization pathways</li>
-                      <li>Manufacturing and scaling considerations</li>
-                      <li>Market analysis and demand assessment</li>
-                      <li>Partnership and investment opportunities</li>
-                    </ul>
-                  </div>
+
+                <div class="audience-item" onclick="showAudienceDetail(4)">
+                  <div class="audience-icon">🌍</div>
+                  <div class="audience-label">General Public</div>
                 </div>
-                
-                <div class="audience-detail-view" id="audience-detail-4">
-                  <div class="audience-detail-header">
-                    <div class="audience-detail-icon">🌍</div>
-                    <h5>General Public</h5>
-                    <button class="close-btn" onclick="hideAudienceDetail()">✕</button>
-                  </div>
-                  <div class="audience-detail-content">
-                    <p>Public engagement addressed:</p>
-                    <ul>
-                      <li>Accessibility and affordability concerns</li>
-                      <li>Environmental impact awareness</li>
-                      <li>Community benefit distribution</li>
-                      <li>Transparency and trust building</li>
-                    </ul>
-                  </div>
+              </div>
+
+              <!-- Audience Detail Views -->
+              <div class="audience-detail-view" id="audience-detail-1">
+                <div class="audience-detail-header">
+                  <div class="audience-detail-icon">🏥</div>
+                  <h5>Healthcare Professionals</h5>
+                  <button class="close-btn" onclick="hideAudienceDetail()">✕</button>
                 </div>
+                <div class="audience-detail-content">
+                  <p>We engaged with doctors, nurses, researchers, and public health officials to understand:</p>
+                  <ul>
+                    <li>Clinical applications and safety protocols</li>
+                    <li>Regulatory compliance requirements</li>
+                    <li>Patient care integration strategies</li>
+                    <li>Healthcare system implementation challenges</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="audience-detail-view" id="audience-detail-2">
+                <div class="audience-detail-header">
+                  <div class="audience-detail-icon">🎓</div>
+                  <h5>Students & Educators</h5>
+                  <button class="close-btn" onclick="hideAudienceDetail()">✕</button>
+                </div>
+                <div class="audience-detail-content">
+                  <p>Educational outreach focused on:</p>
+                  <ul>
+                    <li>Curriculum integration opportunities</li>
+                    <li>Hands-on learning experiences</li>
+                    <li>STEM education enhancement</li>
+                    <li>Future career pathway development</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="audience-detail-view" id="audience-detail-3">
+                <div class="audience-detail-header">
+                  <div class="audience-detail-icon">🏢</div>
+                  <h5>Industry Experts</h5>
+                  <button class="close-btn" onclick="hideAudienceDetail()">✕</button>
+                </div>
+                <div class="audience-detail-content">
+                  <p>Industry collaboration explored:</p>
+                  <ul>
+                    <li>Commercialization pathways</li>
+                    <li>Manufacturing and scaling considerations</li>
+                    <li>Market analysis and demand assessment</li>
+                    <li>Partnership and investment opportunities</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="audience-detail-view" id="audience-detail-4">
+                <div class="audience-detail-header">
+                  <div class="audience-detail-icon">🌍</div>
+                  <h5>General Public</h5>
+                  <button class="close-btn" onclick="hideAudienceDetail()">✕</button>
+                </div>
+                <div class="audience-detail-content">
+                  <p>Public engagement addressed:</p>
+                  <ul>
+                    <li>Accessibility and affordability concerns</li>
+                    <li>Environmental impact awareness</li>
+                    <li>Community benefit distribution</li>
+                    <li>Transparency and trust building</li>
+                  </ul>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
-      
+
       <!-- Graphics Section -->
       <div class="row mt-5">
         <div class="col-12">
           <h4 class="text-center mb-4">Survey Graphics & Visualizations</h4>
           <div class="text-center">
-            <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" 
-                 alt="Survey Graphics" 
-                 class="img-fluid rounded shadow" 
-                 style="max-width: 100%; height: auto; max-height: 400px;">
-            <p class="text-muted mt-2"><small><em>Caption: Add description of your survey graphics, charts, or visualizations here</em></small></p>
+            <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" alt="Survey Graphics"
+              class="img-fluid rounded shadow" style="max-width: 100%; height: auto; max-height: 400px;">
+            <p class="text-muted mt-2"><small><em>Caption: Add description of your survey graphics, charts, or
+                  visualizations here</em></small></p>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Ethical Considerations & Risk Analysis Section -->
-    <div id="ethical-considerations" class="mt-5">
-      <h2>Ethical Considerations & Risk Analysis</h2>
-      <hr />
-      <p>Add your ethical considerations and risk analysis content here...</p>
+    <!-- Risk Analysis Section -->
+    <div id="risk-analysis" class="mt-5">
+      <h2>Risk Analysis</h2>
+      <!-- Ethical Consideration Text Box -->
+      <div class="rounded-text-box mt-3">
+        <h4 class="text-box-header mb-3">Ethical Consideration</h4>
+        <p class="mb-0">Add your ethical consideration content here...</p>
+      </div>
+      <!-- Stakeholder Feedback Text Box -->
+      <div class="rounded-text-box mt-3">
+        <h4 class="text-box-header mb-3">Stakeholder Feedback</h4>
+        <p class="mb-0">Add your stakeholder feedback content here...</p>
+      </div>
+      <!-- Graphics Section -->
+      <div class="row mt-5">
+        <div class="col-12">
+          <h4 class="text-center mb-4">Survey Graphics & Visualizations</h4>
+          <div class="text-center">
+            <img src="{{ url_for('static', filename = 'images/fillerpicture1.jpg') }}" alt="Survey Graphics"
+              class="img-fluid rounded shadow" style="max-width: 100%; height: auto; max-height: 400px;">
+            <p class="text-muted mt-2"><small><em>Caption: Add description of your survey graphics, charts, or
+                  visualizations here</em></small></p>
+          </div>
+        </div>
+      </div>
+      <!-- Conclusion Text Box -->
+      <div class="rounded-text-box mt-3">
+        <h4 class="text-box-header mb-3">Conclusion</h4>
+        <p class="mb-0">Add your conclusion content here...</p>
+      </div>
     </div>
 
   </div>
@@ -719,7 +745,7 @@ the world. Consider how the world affects your work and how your work affects th
   // Auto-advance slideshows (optional)
   function autoAdvanceSlideshows() {
     const slideshowIds = ['city-spouts-slideshow', 'jordan-boys-girls-slideshow', 'student-organization-slideshow'];
-    
+
     slideshowIds.forEach(slideshowId => {
       const slideshow = document.getElementById(slideshowId);
       if (slideshow) {
@@ -738,7 +764,7 @@ the world. Consider how the world affects your work and how your work affects th
   function toggleGoal(goalId) {
     const goalItem = event.currentTarget;
     const goalDetails = document.getElementById(`goal-${goalId}`);
-    
+
     // Toggle expanded state
     goalItem.classList.toggle('expanded');
     goalDetails.classList.toggle('expanded');
@@ -747,12 +773,12 @@ the world. Consider how the world affects your work and how your work affects th
   function showAudienceDetail(audienceId) {
     // Hide the grid
     document.getElementById('audience-grid').style.display = 'none';
-    
+
     // Show the selected detail view
     document.getElementById(`audience-detail-${audienceId}`).classList.add('active');
   }
-  
-  function hideAudienceDetail() {
+
+    function hideAudienceDetail() {
     // Hide all detail views
     document.querySelectorAll('.audience-detail-view').forEach(view => {
       view.classList.remove('active');
@@ -761,6 +787,43 @@ the world. Consider how the world affects your work and how your work affects th
     // Show the grid again
     document.getElementById('audience-grid').style.display = 'grid';
   }
+
+  // Table of Contents Highlighting
+  function highlightCurrentSection() {
+    const sections = document.querySelectorAll('[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const scrollPosition = window.scrollY + 150; // Offset for sticky header
+
+    // Remove active class from all nav links
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+    });
+
+    // Find the current section
+    let currentSection = '';
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop;
+      const sectionHeight = section.offsetHeight;
+      
+      if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+        currentSection = section.getAttribute('id');
+      }
+    });
+
+    // Add active class to corresponding nav link
+    if (currentSection) {
+      const activeLink = document.querySelector(`.nav-link[href="#${currentSection}"]`);
+      if (activeLink) {
+        activeLink.classList.add('active');
+      }
+    }
+  }
+
+  // Add scroll event listener
+  window.addEventListener('scroll', highlightCurrentSection);
+  
+  // Call once on page load to set initial state
+  document.addEventListener('DOMContentLoaded', highlightCurrentSection);
 </script>
 
 {% endblock %}
